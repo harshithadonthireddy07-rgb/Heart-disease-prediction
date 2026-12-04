@@ -146,12 +146,10 @@ Don't forget to give the project a star! Thanks again!
 
 Distributed under the MIT License. See `LICENSE.txt` for more information.
 
-
-## Contact
-
-Hema Kalyan Murapaka - [@kalyanmurapaka274@gmail.com](kalyanmurapaka274@gmail.com)
-
-
 ## Acknowledgements
 
-We'd like to extend our gratitude to all individuals and organizations who have played a role in the development and success of this project. Your support, whether through contributions, inspiration, or encouragement, has been invaluable. Thank you for being a part of our journey.
+This project is based on the original Heart Disease Prediction project by [Kalyan M45](https://github.com/KalyanM45/Heart-Disease-Prediction).
+
+The original project is used as a learning reference. I intend to study, understand, and extend the implementation through my own contributions.
+
+All original work remains subject to its applicable license. Please refer to the LICENSE file for details.
